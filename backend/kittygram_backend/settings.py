@@ -8,12 +8,14 @@ SECRET_KEY = 'django-insecure-cg6*%6d51ef8f#4!r3*$vmxm4)abgjw8mo!4y-q*uq1!4$-89$
 DEBUG = True
 
 ALLOWED_HOSTS = [
+    'ksenia-kittygram.duckdns.org',
     'kittygram-ksenia.duckdns.org',
-    '51.250.78.77',
+    '89.169.138.255',
     '127.0.0.1',
     'localhost',
 ]
 CSRF_TRUSTED_ORIGINS = [
+    'https://ksenia-kittygram.duckdns.org',
     'https://kittygram-ksenia.duckdns.org',
 ]
 
